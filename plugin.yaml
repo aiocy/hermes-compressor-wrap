@@ -1,0 +1,5 @@
+name: compressor-wrap
+description: "Wraps compressed summaries in <compressed-context> structural tags to prevent misinterpretation as new user input"
+version: 1.0.0
+author: aicy
+license: MIT
